@@ -1,0 +1,14 @@
+C:\lab2as\lab2as\bin\Debug\net8.0\lab2as.exe
+C:\lab2as\lab2as\bin\Debug\net8.0\lab2as.deps.json
+C:\lab2as\lab2as\bin\Debug\net8.0\lab2as.runtimeconfig.json
+C:\lab2as\lab2as\bin\Debug\net8.0\lab2as.dll
+C:\lab2as\lab2as\bin\Debug\net8.0\lab2as.pdb
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.GeneratedMSBuildEditorConfig.editorconfig
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.AssemblyInfoInputs.cache
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.AssemblyInfo.cs
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.csproj.CoreCompileInputs.cache
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.dll
+C:\lab2as\lab2as\obj\Debug\net8.0\refint\lab2as.dll
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.pdb
+C:\lab2as\lab2as\obj\Debug\net8.0\lab2as.genruntimeconfig.cache
+C:\lab2as\lab2as\obj\Debug\net8.0\ref\lab2as.dll
